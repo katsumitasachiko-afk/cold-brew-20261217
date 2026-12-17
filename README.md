@@ -12,3 +12,10 @@
 
 ## License
 MIT License - Copyright (c) 2026 katsumitasachiko-afk
+
+## Usage
+Generate `entry.txt` in a local output directory:
+
+```bash
+MAKEFUN_OUTPUT_DIR=./out python3 main.py
+```
